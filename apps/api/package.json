@@ -11,12 +11,12 @@
     "@app/contracts": "workspace:*",
     "@app/core": "workspace:*",
     "@app/github": "workspace:*",
+    "@app/quota": "workspace:*",
     "@app/scanners": "workspace:*",
     "@app/store-sqlite": "workspace:*",
     "@app/worker": "workspace:*",
-    "@hono/node-server": "^2.1.1",
-    "hono": "^4.9.0",
-    "@app/quota": "workspace:*"
+    "@hono/node-server": "^2.1.11",
+    "hono": "^4.13.24"
   },
   "devDependencies": {
     "@types/node": "^24.0.0"

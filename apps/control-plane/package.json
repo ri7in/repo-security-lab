@@ -10,15 +10,15 @@
   },
   "dependencies": {
     "@app/api": "workspace:*",
+    "@app/branding": "workspace:*",
     "@app/contracts": "workspace:*",
     "@app/core": "workspace:*",
     "@app/github": "workspace:*",
+    "@app/quota": "workspace:*",
     "@app/store-d1": "workspace:*",
     "@app/store-http": "workspace:*",
     "@app/worker-protocol": "workspace:*",
-    "hono": "^4.9.0",
-    "zod": "^4.0.0",
-    "@app/quota": "workspace:*",
-    "@app/branding": "workspace:*"
+    "hono": "^4.13.24",
+    "zod": "^4.6.7"
   }
 }
